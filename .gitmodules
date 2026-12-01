@@ -1256,3 +1256,6 @@
 [submodule "libraries/drivers/vl53l5cx"]
 	path = libraries/drivers/vl53l5cx
 	url = https://github.com/adafruit/Adafruit_CircuitPython_VL53L5CX.git
+[submodule "libraries/drivers/vl53l7cx"]
+	path = libraries/drivers/vl53l7cx
+	url = https://github.com/adafruit/Adafruit_CircuitPython_VL53L7CX.git
