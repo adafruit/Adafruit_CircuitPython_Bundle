@@ -13,12 +13,19 @@ concurrency:
   group: bundle-folder-images
   cancel-in-progress: true
 
+# Pushing the folder-images branch needs contents: write. Nothing else is needed.
+permissions:
+  contents: write
+
 jobs:
   update-images:
     if: github.repository_owner == 'adafruit'
     runs-on: ubuntu-24.04
     steps:
     - uses: actions/checkout@v6
+      with:
+        # The push below passes the token explicitly, so don't leave it on disk.
+        persist-credentials: false
 
     - name: checkout submodules
       run: git submodule update --init --jobs 16 --depth 1
