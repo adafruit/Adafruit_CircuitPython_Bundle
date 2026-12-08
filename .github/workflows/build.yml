@@ -6,6 +6,9 @@ name: Build CI
 
 on: [pull_request, push]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -29,6 +32,8 @@ jobs:
       with:
         submodules: true
         fetch-depth: 0
+        # Later steps don't need the token, so don't leave it on disk.
+        persist-credentials: false
     - name: Install deps
       run: |
         sudo apt-get install gettext

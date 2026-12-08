@@ -10,6 +10,11 @@ on:
     types:
       - completed
 
+# The action comments on, and adds a reaction to, the pull request that failed.
+permissions:
+  issues: write
+  pull-requests: write
+
 jobs:
   post-help:
     runs-on: ubuntu-latest
