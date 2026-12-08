@@ -9,6 +9,10 @@ on:
   release:
     types: [published]
 
+# Uploading release assets needs contents: write. Nothing else is needed.
+permissions:
+  contents: write
+
 jobs:
   upload-release-assets:
     runs-on: ubuntu-latest
@@ -32,6 +36,8 @@ jobs:
       with:
         submodules: true
         fetch-depth: 0
+        # Later steps don't need the token, so don't leave it on disk.
+        persist-credentials: false
     - name: Install deps
       run: |
         sudo apt-get install gettext
