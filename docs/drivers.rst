@@ -194,7 +194,9 @@ modules may have a CircuitPython Core API implementation too.
 
     asyncio (asyncio) <https://docs.circuitpython.org/projects/asyncio/en/latest/>
     binascii (adafruit_binascii) <https://docs.circuitpython.org/projects/binascii/en/latest/>
+    calendar (adafruit_calendar) <https://docs.circuitpython.org/projects/calendar/en/latest/>
     datetime (adafruit_datetime) <https://docs.circuitpython.org/projects/datetime/en/latest/>
+    dateutil (adafruit_dateutil) <https://docs.circuitpython.org/projects/dateutil/en/latest/>
     IterTools (adafruit_itertools) <https://docs.circuitpython.org/projects/itertools/en/latest/>
     pathlib (adafruit_pathlib) <https://docs.circuitpython.org/projects/pathlib/en/latest/>
     Logging  (adafruit_logging) <https://docs.circuitpython.org/projects/logging/en/latest/>
