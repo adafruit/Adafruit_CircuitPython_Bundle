@@ -1259,3 +1259,9 @@
 [submodule "libraries/drivers/vl53l7cx"]
 	path = libraries/drivers/vl53l7cx
 	url = https://github.com/adafruit/Adafruit_CircuitPython_VL53L7CX.git
+[submodule "libraries/helpers/calendar"]
+	path = libraries/helpers/calendar
+	url = https://github.com/adafruit/Adafruit_CircuitPython_Calendar.git
+[submodule "libraries/helpers/dateutil"]
+	path = libraries/helpers/dateutil
+	url = https://github.com/adafruit/Adafruit_CircuitPython_Dateutil.git
