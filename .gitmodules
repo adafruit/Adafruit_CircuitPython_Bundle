@@ -1259,3 +1259,6 @@
 [submodule "libraries/drivers/vl53l7cx"]
 	path = libraries/drivers/vl53l7cx
 	url = https://github.com/adafruit/Adafruit_CircuitPython_VL53L7CX.git
+[submodule "libraries/drivers/paperprint"]
+	path = libraries/drivers/paperprint
+	url = https://github.com/adafruit/Adafruit_CircuitPython_PaperPrint.git
