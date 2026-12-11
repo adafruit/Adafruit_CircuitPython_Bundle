@@ -5,16 +5,18 @@
 name: Release Actions
 
 on:
+  # A manual run builds the bundles but does not upload them.
   workflow_dispatch:
   release:
     types: [published]
 
-# Uploading release assets needs contents: write. Nothing else is needed.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  upload-release-assets:
+  # Builds the bundles from the libraries. This job has a read-only token and
+  # no secrets.
+  build:
     runs-on: ubuntu-latest
     steps:
     - name: Translate Repo Name For Build Tools filename_prefix
@@ -44,12 +46,37 @@ jobs:
         pip install -r requirements.txt
     - name: Build assets
       run: circuitpython-build-bundles --filename_prefix ${{ steps.repo-name.outputs.repo-name }} --library_location libraries --library_depth 2 --package_folder_prefix "adafruit_, asyncio"
-    - name: Upload Release Assets
-      uses: shogo82148/actions-upload-release-asset@v1
+    - name: Save the bundles for the upload job
+      uses: actions/upload-artifact@v7
       with:
-        asset_path: "bundles/*"
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        upload_url: ${{ github.event.release.upload_url }}
+        name: bundles
+        path: bundles/
+        if-no-files-found: error
+        # Long enough that a failed upload job can be re-run without rebuilding.
+        retention-days: 7
+
+  # Publishes the bundles that the build job made. This job has the write
+  # token and the AWS key. It does not check out the repository or run any
+  # build.
+  upload:
+    needs: build
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    permissions:
+      # Uploading release assets needs contents: write.
+      contents: write
+    steps:
+    - name: Get the bundles from the build job
+      uses: actions/download-artifact@v8
+      with:
+        name: bundles
+        path: bundles
+    - name: Upload Release Assets
+      env:
+        GH_TOKEN: ${{ github.token }}
+        TAG: ${{ github.event.release.tag_name }}
+      # --clobber replaces assets left by an earlier attempt, so this job can be re-run.
+      run: gh release upload "$TAG" bundles/* --repo "$GITHUB_REPOSITORY" --clobber
     - name: Upload Assets To AWS S3
       env:
         AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}

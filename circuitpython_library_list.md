@@ -1,7 +1,7 @@
 # Adafruit CircuitPython Libraries
 ![Blinka Reading](https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/assets/BlinkaBook.png)  
 Here is a listing of current Adafruit CircuitPython Libraries.  
-There are 419 libraries available.
+There are 421 libraries available.
 
 ## Drivers:
 * [Adafruit CircuitPython 24LC32](https://github.com/adafruit/Adafruit_CircuitPython_24LC32.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-24lc32)) ([Docs](https://docs.circuitpython.org/projects/24lc32/en/latest/))
@@ -320,6 +320,7 @@ There are 419 libraries available.
 * [Adafruit CircuitPython BluefruitConnect](https://github.com/adafruit/Adafruit_CircuitPython_BluefruitConnect.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-bluefruitconnect)) ([Docs](https://docs.circuitpython.org/projects/bluefruitconnect/en/latest/))
 * [Adafruit CircuitPython BoardTest](https://github.com/adafruit/Adafruit_CircuitPython_BoardTest.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-boardtest)) ([Docs](https://docs.circuitpython.org/projects/boardtest/en/latest/))
 * [Adafruit CircuitPython BusDevice](https://github.com/adafruit/Adafruit_CircuitPython_BusDevice.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-busdevice)) ([Docs](https://docs.circuitpython.org/projects/busdevice/en/latest/))
+* [Adafruit CircuitPython Calendar](https://github.com/adafruit/Adafruit_CircuitPython_Calendar.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-calendar)) ([Docs](https://docs.circuitpython.org/projects/calendar/en/latest/))
 * [Adafruit CircuitPython CheckBox](https://github.com/adafruit/Adafruit_CircuitPython_CheckBox.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-checkbox)) ([Docs](https://docs.circuitpython.org/projects/checkbox/en/latest/))
 * [Adafruit CircuitPython Color Terminal](https://github.com/adafruit/Adafruit_CircuitPython_Color_Terminal.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-color-terminal)) ([Docs](https://docs.circuitpython.org/projects/color_terminal/en/latest/))
 * [Adafruit CircuitPython Colorsys](https://github.com/adafruit/Adafruit_CircuitPython_Colorsys.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-colorsys)) ([Docs](https://docs.circuitpython.org/projects/colorsys/en/latest/))
@@ -327,6 +328,7 @@ There are 419 libraries available.
 * [Adafruit CircuitPython CursorControl](https://github.com/adafruit/Adafruit_CircuitPython_CursorControl.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-cursorcontrol)) ([Docs](https://docs.circuitpython.org/projects/cursorcontrol/en/latest/))
 * [Adafruit CircuitPython Dang](https://github.com/adafruit/Adafruit_CircuitPython_Dang.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-dang)) ([Docs](https://docs.circuitpython.org/projects/dang/en/latest/))
 * [Adafruit CircuitPython Dash Display](https://github.com/adafruit/Adafruit_CircuitPython_Dash_Display) ([PyPi](https://pypi.org/project/adafruit-circuitpython-dash-display)) ([Docs](https://docs.circuitpython.org/projects/dash_display/en/latest/))
+* [Adafruit CircuitPython Dateutil](https://github.com/adafruit/Adafruit_CircuitPython_Dateutil.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-dateutil)) ([Docs](https://docs.circuitpython.org/projects/dateutil/en/latest/))
 * [Adafruit CircuitPython Debouncer](https://github.com/adafruit/Adafruit_CircuitPython_Debouncer.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-debouncer)) ([Docs](https://docs.circuitpython.org/projects/debouncer/en/latest/))
 * [Adafruit CircuitPython Debug I2C](https://github.com/adafruit/Adafruit_CircuitPython_Debug_I2C.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-debug-i2c)) ([Docs](https://docs.circuitpython.org/projects/debug_i2c/en/latest/))
 * [Adafruit CircuitPython Display AnalogClock](https://github.com/adafruit/Adafruit_CircuitPython_Display_AnalogClock.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-display-analogclock)) ([Docs](https://docs.circuitpython.org/projects/display-analogclock/en/latest/))
