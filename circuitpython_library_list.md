@@ -1,7 +1,7 @@
 # Adafruit CircuitPython Libraries
 ![Blinka Reading](https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/assets/BlinkaBook.png)  
 Here is a listing of current Adafruit CircuitPython Libraries.  
-There are 421 libraries available.
+There are 422 libraries available.
 
 ## Drivers:
 * [Adafruit CircuitPython 24LC32](https://github.com/adafruit/Adafruit_CircuitPython_24LC32.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-24lc32)) ([Docs](https://docs.circuitpython.org/projects/24lc32/en/latest/))
@@ -181,6 +181,7 @@ There are 421 libraries available.
 * [Adafruit CircuitPython PCT2075](https://github.com/adafruit/Adafruit_CircuitPython_PCT2075.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-pct2075)) ([Docs](https://docs.circuitpython.org/projects/pct2075/en/latest/))
 * [Adafruit CircuitPython PM25](https://github.com/adafruit/Adafruit_CircuitPython_PM25.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-pm25)) ([Docs](https://docs.circuitpython.org/projects/pm25/en/latest/))
 * [Adafruit CircuitPython PN532](https://github.com/adafruit/Adafruit_CircuitPython_PN532.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-pn532)) ([Docs](https://docs.circuitpython.org/projects/pn532/en/latest/))
+* [Adafruit CircuitPython PaperPrint](https://github.com/adafruit/Adafruit_CircuitPython_PaperPrint.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-paperprint)) ([Docs](https://docs.circuitpython.org/projects/paperprint/en/latest/))
 * [Adafruit CircuitPython Pixie](https://github.com/adafruit/Adafruit_CircuitPython_Pixie.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-pixie)) ([Docs](https://docs.circuitpython.org/projects/pixie/en/latest/))
 * [Adafruit CircuitPython PyPortal](https://github.com/adafruit/Adafruit_CircuitPython_PyPortal.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-pyportal)) ([Docs](https://docs.circuitpython.org/projects/pyportal/en/latest/))
 * [Adafruit CircuitPython QMC5883P](https://github.com/adafruit/Adafruit_CircuitPython_QMC5883P.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-qmc5883p)) ([Docs](https://docs.circuitpython.org/projects/qmc5883p/en/latest/))
