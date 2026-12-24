@@ -1268,3 +1268,6 @@
 [submodule "libraries/helpers/dateutil"]
 	path = libraries/helpers/dateutil
 	url = https://github.com/adafruit/Adafruit_CircuitPython_Dateutil.git
+[submodule "libraries/helpers/crt"]
+	path = libraries/helpers/crt
+	url = https://github.com/adafruit/Adafruit_CircuitPython_CRT.git
