@@ -1,7 +1,7 @@
 # Adafruit CircuitPython Libraries
 ![Blinka Reading](https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/assets/BlinkaBook.png)  
 Here is a listing of current Adafruit CircuitPython Libraries.  
-There are 422 libraries available.
+There are 423 libraries available.
 
 ## Drivers:
 * [Adafruit CircuitPython 24LC32](https://github.com/adafruit/Adafruit_CircuitPython_24LC32.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-24lc32)) ([Docs](https://docs.circuitpython.org/projects/24lc32/en/latest/))
@@ -321,6 +321,7 @@ There are 422 libraries available.
 * [Adafruit CircuitPython BluefruitConnect](https://github.com/adafruit/Adafruit_CircuitPython_BluefruitConnect.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-bluefruitconnect)) ([Docs](https://docs.circuitpython.org/projects/bluefruitconnect/en/latest/))
 * [Adafruit CircuitPython BoardTest](https://github.com/adafruit/Adafruit_CircuitPython_BoardTest.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-boardtest)) ([Docs](https://docs.circuitpython.org/projects/boardtest/en/latest/))
 * [Adafruit CircuitPython BusDevice](https://github.com/adafruit/Adafruit_CircuitPython_BusDevice.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-busdevice)) ([Docs](https://docs.circuitpython.org/projects/busdevice/en/latest/))
+* [Adafruit CircuitPython CRT](https://github.com/adafruit/Adafruit_CircuitPython_CRT.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-crt)) ([Docs](https://docs.circuitpython.org/projects/crt/en/latest/))
 * [Adafruit CircuitPython Calendar](https://github.com/adafruit/Adafruit_CircuitPython_Calendar.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-calendar)) ([Docs](https://docs.circuitpython.org/projects/calendar/en/latest/))
 * [Adafruit CircuitPython CheckBox](https://github.com/adafruit/Adafruit_CircuitPython_CheckBox.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-checkbox)) ([Docs](https://docs.circuitpython.org/projects/checkbox/en/latest/))
 * [Adafruit CircuitPython Color Terminal](https://github.com/adafruit/Adafruit_CircuitPython_Color_Terminal.git) ([PyPi](https://pypi.org/project/adafruit-circuitpython-color-terminal)) ([Docs](https://docs.circuitpython.org/projects/color_terminal/en/latest/))
